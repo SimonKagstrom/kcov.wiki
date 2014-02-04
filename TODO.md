@@ -1,5 +1,4 @@
 ## Release critical
-* Add tests for --collect-only/--report-only
 
 ## Architectures
 * Implement ARM-support for ptrace
