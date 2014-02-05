@@ -1,5 +1,8 @@
 ## Release critical
 
+## Ptrace
+* Use kernel 3.1 PTRACE_SEIZE, PTRACE_INTERRUPT instead of attach?
+
 ## Architectures
 * Implement ARM-support for ptrace
 
