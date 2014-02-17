@@ -1,4 +1,6 @@
 ## Release critical
+* Test on 32-bit systems
+* Python code coverage
 
 ## Ptrace
 * Use kernel 3.1 PTRACE_SEIZE, PTRACE_INTERRUPT instead of attach?
