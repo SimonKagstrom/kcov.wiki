@@ -2,6 +2,9 @@
 * Test on 32-bit systems
 * Python code coverage
 
+## Misc
+* Use uint64_t for addresses
+
 ## Ptrace
 * Use kernel 3.1 PTRACE_SEIZE, PTRACE_INTERRUPT instead of attach?
 
