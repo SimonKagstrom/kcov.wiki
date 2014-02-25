@@ -1,8 +1,6 @@
 ## Release critical
 * Test on 32-bit systems
-* Python code coverage
-
-## Misc
+* Correct CRC calculation for python scripts
 * Use uint64_t for addresses
 
 ## Ptrace
