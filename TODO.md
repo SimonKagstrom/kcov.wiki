@@ -1,9 +1,13 @@
 ## Release critical
 * Test on 32-bit systems
-* Use uint64_t for addresses
-* Handle ctrl-c for Python scripts
+* Handle ctrl-c for Python scripts (leaves processes!)
 
-## Ptrace
+## Python engine
+* Improve handling of multi-line strings
+* Map last line of a multi-line string to the first on assignments
+* Handle backslashes
+
+## Ptrace engine
 * Use kernel 3.1 PTRACE_SEIZE, PTRACE_INTERRUPT instead of attach?
 
 ## Architectures
@@ -14,3 +18,6 @@
 * Make it possible to supply multiple binaries for --report-only
 * Produce database files of addresses-to-instrument so that binaries without symbols can be used
 * Add a shared library that can be LD_PRELOAD:ed for coverage
+
+## Misc
+* Use uint64_t for addresses
