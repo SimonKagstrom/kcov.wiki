@@ -1,7 +1,7 @@
 ## Release critical
 * Test on 32-bit systems
-* Correct CRC calculation for python scripts
 * Use uint64_t for addresses
+* Handle ctrl-c for Python scripts
 
 ## Ptrace
 * Use kernel 3.1 PTRACE_SEIZE, PTRACE_INTERRUPT instead of attach?
