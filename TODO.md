@@ -10,6 +10,10 @@
 ## Ptrace engine
 * Use kernel 3.1 PTRACE_SEIZE, PTRACE_INTERRUPT instead of attach?
 
+## ELF parser
+* Rewrite to use libbfd
+* Show unreachable code somehow (e.g., to detect goto fail; goto fail; dead code-type of errors)
+
 ## Architectures
 * Implement ARM-support for ptrace
 
