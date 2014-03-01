@@ -25,3 +25,4 @@
 
 ## Misc
 * Use uint64_t for addresses
+* Make ptrace build optional
