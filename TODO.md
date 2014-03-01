@@ -1,9 +1,7 @@
 ## Release critical
 * Test on 32-bit systems
-* Handle ctrl-c for Python scripts (leaves processes!)
 
 ## Python engine
-* Improve handling of multi-line strings
 * Map last line of a multi-line string to the first on assignments
 * Handle backslashes
 
