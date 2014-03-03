@@ -28,3 +28,4 @@
 ## Misc
 * Use uint64_t for addresses
 * Make ptrace build optional
+* Make robot framework tests stable (probably need to remove output dir between runs)
