@@ -1,4 +1,5 @@
 ## Release critical
+* Make lib::data_area static...
 * Test on 32-bit systems
 
 ## Python engine
