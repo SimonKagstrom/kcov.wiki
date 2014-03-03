@@ -4,6 +4,8 @@
 
 ## Python engine
 * Map last line of a multi-line string to the first on assignments
+* Correct handling of exceptions in report_trace
+* Expand paths to avoid ../ stuff in the web view
 * Handle backslashes
 
 ## Ptrace engine
