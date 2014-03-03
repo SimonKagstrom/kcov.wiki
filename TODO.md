@@ -1,12 +1,10 @@
 ## Release critical
 * Make lib::data_area static...
 * Test on 32-bit systems
-* python: Looses track of FIFO magic in some cases
 
 ## Python engine
 * Map last line of a multi-line string to the first on assignments
 * Handle single-line strings-only (e.g., 'This is a comment')
-* Correct handling of exceptions in report_trace
 * Expand paths to avoid ../ stuff in the web view
 * Handle backslashes
 * Use a C python module and skip the FIFO stuff altogether...
