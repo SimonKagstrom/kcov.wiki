@@ -7,7 +7,6 @@
 * Expand paths to avoid ../ stuff in the web view
 * Handle backslashes
 * Use a C python module and skip the FIFO stuff altogether...
-* Test --python-command=python3 in robot framework tests
 
 ## Ptrace engine
 * Use kernel 3.1 PTRACE_SEIZE, PTRACE_INTERRUPT instead of attach?
