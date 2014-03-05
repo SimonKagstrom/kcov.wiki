@@ -6,6 +6,7 @@
 * Handle single-line strings-only (e.g., 'This is a comment')
 * Expand paths to avoid ../ stuff in the web view
 * Handle backslashes
+* Correct data accumulation?
 * Use a C python module and skip the FIFO stuff altogether...
 
 ## Ptrace engine
