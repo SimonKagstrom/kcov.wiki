@@ -7,12 +7,16 @@
 * Expand paths to avoid ../ stuff in the web view
 * Handle backslashes
 * Correct data accumulation?
+* On exceptions, it seems the covered data is NULL:ed??
 * Use a C python module and skip the FIFO stuff altogether...
 
 ## Ptrace engine
 * Use kernel 3.1 PTRACE_SEIZE, PTRACE_INTERRUPT instead of attach?
 * Implement ARM-support
 * Make portable to FreeBSD, Mac OS X
+
+## Kernel engine
+* Actually implement...
 
 ## ELF parser
 * Rewrite to use libbfd
