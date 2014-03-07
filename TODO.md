@@ -16,7 +16,8 @@
 * Make portable to FreeBSD, Mac OS X
 
 ## Kernel engine
-* Actually implement...
+* Make the implementation work
+* Use register_module_notifier to catch when modules are loaded
 
 ## ELF parser
 * Rewrite to use libbfd
