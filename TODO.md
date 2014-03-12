@@ -29,6 +29,10 @@
 * Produce database files of addresses-to-instrument so that binaries without symbols can be used
 * Add a shared library that can be LD_PRELOAD:ed for coverage
 
+## C++11-izing, refactoring
+* panic_if -> static_assert
+* const char * -> const std::string &
+
 ## Misc
 * Use uint64_t for addresses
 * Make ptrace build optional
