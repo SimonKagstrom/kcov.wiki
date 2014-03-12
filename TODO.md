@@ -31,7 +31,6 @@
 
 ## C++11-izing, refactoring
 * panic_if -> static_assert
-* const char * -> const std::string &
 
 ## Misc
 * Use uint64_t for addresses
