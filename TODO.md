@@ -4,11 +4,10 @@
 ## Python engine
 * Map last line of a multi-line string to the first on assignments
 * Handle single-line strings-only (e.g., 'This is a comment')
-* Expand paths to avoid ../ stuff in the web view
 * Handle backslashes
-* Correct data accumulation?
 * On exceptions, it seems the covered data is NULL:ed??
 * Use a C python module and skip the FIFO stuff altogether...
+* Disregard lines with only "},", "}" (as in map endings)
 
 ## Ptrace engine
 * Use kernel 3.1 PTRACE_SEIZE, PTRACE_INTERRUPT instead of attach?
@@ -16,8 +15,9 @@
 * Make portable to FreeBSD, Mac OS X
 
 ## Kernel engine
-* Make the implementation work
-* Use register_module_notifier to catch when modules are loaded
+* Build the kernel itself and test
+* Test with larger modules
+* See if something can be done about .init.text, .exit.text
 
 ## ELF parser
 * Rewrite to use libbfd
