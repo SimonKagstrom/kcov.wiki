@@ -8,6 +8,7 @@
 * On exceptions, it seems the covered data is NULL:ed??
 * Use a C python module and skip the FIFO stuff altogether...
 * Disregard lines with only "},", "}" (as in map endings)
+* Use select() to avoid hanging on input from the pipe (allows output generation while waiting)
 
 ## Ptrace engine
 * Use kernel 3.1 PTRACE_SEIZE, PTRACE_INTERRUPT instead of attach?
@@ -18,6 +19,7 @@
 * Build the kernel itself and test
 * Test with larger modules
 * See if something can be done about .init.text, .exit.text
+* Use select() to avoid hanging on input from the kernel (allows output generation while waiting)
 
 ## ELF parser
 * Rewrite to use libbfd
