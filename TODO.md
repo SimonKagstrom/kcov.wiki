@@ -9,6 +9,7 @@
 * Use a C python module and skip the FIFO stuff altogether...
 * Disregard lines with only "},", "}" (as in map endings)
 * Use select() to avoid hanging on input from the pipe (allows output generation while waiting)
+* Accumulation of data is sometimes broken, unclear why
 
 ## Ptrace engine
 * Use kernel 3.1 PTRACE_SEIZE, PTRACE_INTERRUPT instead of attach?
