@@ -7,7 +7,6 @@
 * Handle single-line strings-only (e.g., 'This is a comment')
 * Disregard lines with only "},", "}" (as in map endings)
 * Handle backslashes
-
 * On exceptions, it seems the covered data is NULL:ed??
 * Use a C python module and skip the FIFO stuff altogether...
 * Accumulation of data is sometimes broken, unclear why
@@ -39,3 +38,4 @@
 ## Misc
 * Use uint64_t for addresses
 * Make ptrace build optional
+* Provide a hash-bang binary that does kcov collection (for python, shell etc)
