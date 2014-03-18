@@ -5,11 +5,11 @@
 ## Python engine
 * Map last line of a multi-line string to the first on assignments
 * Handle single-line strings-only (e.g., 'This is a comment')
+* Disregard lines with only "},", "}" (as in map endings)
 * Handle backslashes
+
 * On exceptions, it seems the covered data is NULL:ed??
 * Use a C python module and skip the FIFO stuff altogether...
-* Disregard lines with only "},", "}" (as in map endings)
-* Use select() to avoid hanging on input from the pipe (allows output generation while waiting)
 * Accumulation of data is sometimes broken, unclear why
 
 ## Ptrace engine
