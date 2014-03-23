@@ -15,8 +15,8 @@
 * Make portable to FreeBSD, Mac OS X
 
 ## Kernel engine
-* Build the kernel itself and test
 * Test with larger modules
+* Fix kpc_unlink_next list_del memory bug
 * See if something can be done about .init.text, .exit.text
 * Use select() to avoid hanging on input from the kernel (allows output generation while waiting)
 
