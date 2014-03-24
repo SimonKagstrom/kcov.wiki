@@ -16,6 +16,7 @@
 
 ## Kernel engine
 * Test with larger modules
+* Use S_IRUGO etc
 * Fix kpc_unlink_next list_del memory bug
 * See if something can be done about .init.text, .exit.text
 * Use select() to avoid hanging on input from the kernel (allows output generation while waiting)
