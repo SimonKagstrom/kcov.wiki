@@ -16,7 +16,6 @@
 
 ## Kernel engine
 * Test with larger modules
-* kprobe-coverage: Return -E2BIG on >= PAGE_SIZE writes.
 * kprobe-coverage: Use S_IRUGO etc
 * kprobe-coverage: Fix kpc_unlink_next list_del memory bug
 * See if something can be done about .init.text, .exit.text
