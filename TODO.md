@@ -17,7 +17,8 @@
 ## Kernel engine
 * Test with larger modules
 * kprobe-coverage: Use S_IRUGO etc
-* kprobe-coverage: Fix kpc_unlink_next list_del memory bug
+* kprobe-coverage: Use singlethreaded workqueue for entries
+* kprobe-coverage: Only allow one to open the show file
 * See if something can be done about .init.text, .exit.text
 * Use select() to avoid hanging on input from the kernel (allows output generation while waiting)
 
