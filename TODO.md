@@ -15,6 +15,7 @@
 
 ## Kernel engine
 * Test with larger modules
+* Oops... Maybe use trace-kprobes.c instead...
 * kprobe-coverage: Use S_IRUGO etc
 * kprobe-coverage: Use singlethreaded workqueue for entries
 * kprobe-coverage: Only allow one to open the show file
