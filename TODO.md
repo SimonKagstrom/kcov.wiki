@@ -1,5 +1,4 @@
 ## Release critical
-* Web page: Describe that it supports python code in the feature list
 * Test on 32-bit systems
 
 ## Python engine
