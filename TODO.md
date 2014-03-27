@@ -17,7 +17,6 @@
 * Test with larger modules
 * Oops... Maybe use trace-kprobes.c instead...
 * kprobe-coverage: Use S_IRUGO etc
-* kprobe-coverage: Use singlethreaded workqueue for entries
 * kprobe-coverage: Only allow one to open the show file
 * See if something can be done about .init.text, .exit.text
 * Use select() to avoid hanging on input from the kernel (allows output generation while waiting)
