@@ -35,6 +35,12 @@
 ## C++11-izing, refactoring
 * panic_if -> static_assert
 
+## Web pages
+* Sorting columns via JavaScript
+* Nicer looks, less strong colors (help!)
+* Code highlighting
+* Make marked lines extend to the end of the line
+
 ## Misc
 * Use uint64_t for addresses
 * Make ptrace build optional
