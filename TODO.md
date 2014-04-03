@@ -35,7 +35,10 @@
 ## C++11-izing, refactoring
 * panic_if -> static_assert
 
-## Web pages
+## Output
+* Fix Issue #16: register combined FileParser/Writer that gets and marshals metadata from the regular FileParser and reads metadata from all places on OutputHandler::produce()
+
+### Web pages
 * Sorting columns via JavaScript
 * Nicer looks, less strong colors (help!)
 * Code highlighting
