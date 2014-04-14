@@ -24,6 +24,7 @@
 ## ELF parser
 * Rewrite to use libbfd
 * Show unreachable code somehow (e.g., to detect goto fail; goto fail; dead code-type of errors)
+* Add --verify option which disassembles symbols before setting breakpoints: Throw away entries in the middle of instructions
 
 ## Server mode
 * Separate output dir and database dir for --report-only
