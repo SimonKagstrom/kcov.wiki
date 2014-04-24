@@ -1,5 +1,7 @@
 ## Release critical
 * Test on 32-bit systems
+* Correct unit test failures
+* Correct robotframework failures
 
 ## Python engine
 * Map last line of a multi-line string to the first on assignments
