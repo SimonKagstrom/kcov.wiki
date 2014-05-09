@@ -40,6 +40,7 @@
 ## Output
 * Fix Issue #16: register combined FileParser/Writer that gets and marshals metadata from the regular FileParser and reads metadata from all places on OutputHandler::produce()
 * Add robot framework test for --include-path, --include-pattern etc.
+* Global index summary seems to be wrong (nr lines executed)
 
 ### Web pages
 * Sorting columns via JavaScript
