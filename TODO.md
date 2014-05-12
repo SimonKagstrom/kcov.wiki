@@ -22,6 +22,9 @@
 * See if something can be done about .init.text, .exit.text
 * Use select() to avoid hanging on input from the kernel (allows output generation while waiting)
 
+## BASH engine
+* Implement (i.e., replace shcov)
+
 ## ELF parser
 * Rewrite to use libbfd
 * Show unreachable code somehow (e.g., to detect goto fail; goto fail; dead code-type of errors)
@@ -40,6 +43,7 @@
 ## Output
 * Add robot framework test for --include-path, --include-pattern etc.
 * Global index summary seems to be wrong (nr lines executed)
+* File locking to avoid races
 
 ### Web pages
 * Sorting columns via JavaScript
@@ -47,6 +51,7 @@
 * Code highlighting
 * Make marked lines extend to the end of the line
 * Put merged results last in the HTML view
+* JSON/Tempo.js-based output
 
 ## Misc
 * Use uint64_t for addresses
