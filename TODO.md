@@ -44,7 +44,6 @@
 
 ## Output
 * Add robot framework test for --include-path, --include-pattern etc.
-* Global index summary seems to be wrong (nr lines executed)
 * File locking to avoid races
 
 ### Web pages
