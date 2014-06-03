@@ -1,4 +1,5 @@
 ## Release critical (permanent list)
+* web: Sorting columns via JavaScript
 * Test on 32-bit systems
 * Correct unit test failures
 * Update man page
@@ -48,12 +49,10 @@
 * File locking to avoid races
 
 ### Web pages
-* Sorting columns via JavaScript
 * Nicer looks, less strong colors (help!)
 * Code highlighting
 * Make marked lines extend to the end of the line
 * Put merged results last in the HTML view
-* JSON/Tempo.js-based output
 
 ## Misc
 * Use uint64_t for addresses
