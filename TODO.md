@@ -1,5 +1,6 @@
 ## Release critical (permanent list)
 * web: Sorting columns via JavaScript
+* web: Failed to load resource: net::ERR_FILE_NOT_FOUND {{covered_img}}
 * Test on 32-bit systems
 * Correct unit test failures
 * Update man page
