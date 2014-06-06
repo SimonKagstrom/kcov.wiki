@@ -1,7 +1,4 @@
 ## Release critical (permanent list)
-* web: 120%, "så många procent finns inte"
-* web: Sorting columns via JavaScript
-* web: Failed to load resource: net::ERR_FILE_NOT_FOUND {{covered_img}}
 * Add tempo.js etc to licenses
 * Test on 32-bit systems
 * Correct unit test failures
