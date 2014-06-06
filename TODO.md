@@ -49,7 +49,6 @@
 * File locking to avoid races
 
 ### Web pages
-* Nicer looks, less strong colors (help!)
 * Code highlighting
 * Make marked lines extend to the end of the line
 * Put merged results last in the HTML view
