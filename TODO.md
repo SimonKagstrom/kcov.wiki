@@ -1,5 +1,4 @@
 ## Release critical (permanent list)
-* merge-parser: Correct output summary bug when running two programs (calc + kcov ut + calc)
 * Add tempo.js etc to licenses
 * Test on 32-bit systems
 * Correct unit test failures
@@ -47,6 +46,7 @@
 
 ## Output
 * Add robot framework test for --include-path, --include-pattern etc.
+* Make merge-parser remember include/exclude patterns (e.g., calc + ./ut + pattern + calc)
 * File locking to avoid races
 
 ### Web pages
