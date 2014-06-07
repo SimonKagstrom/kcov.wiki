@@ -47,7 +47,6 @@
 ## Output
 * Add robot framework test for --include-path, --include-pattern etc.
 * File locking to avoid races
-* --exclude-pattern is broken, fix again and add test for it
 
 ### Web pages
 * Code highlighting
