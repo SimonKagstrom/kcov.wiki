@@ -46,13 +46,12 @@
 
 ## Output
 * Add robot framework test for --include-path, --include-pattern etc.
-* Make merge-parser remember include/exclude patterns (e.g., calc + ./ut + pattern + calc)
 * File locking to avoid races
+* --exclude-pattern is broken, fix again and add test for it
 
 ### Web pages
 * Code highlighting
 * Make marked lines extend to the end of the line
-* Put merged results last in the HTML view
 
 ## Misc
 * Use uint64_t for addresses
