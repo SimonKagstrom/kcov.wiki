@@ -1,5 +1,4 @@
 ## Release critical (permanent list)
-* Add tempo.js etc to licenses
 * Test on 32-bit systems
 * Correct unit test failures
 * Update man page
