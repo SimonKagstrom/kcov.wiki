@@ -15,7 +15,6 @@
 * Use kernel 3.1 PTRACE_SEIZE, PTRACE_INTERRUPT instead of attach?
 * Implement ARM-support
 * Make portable to FreeBSD, Mac OS X
-* "Killed" after normal termination doesn't look very good
 
 ## Kernel engine
 * Test with larger modules
@@ -44,6 +43,7 @@
 * panic_if -> static_assert
 
 ## Output
+* Add --merge option to just merge multiple output directories
 * Add robot framework test for --include-path, --include-pattern etc.
 * File locking to avoid races
 
