@@ -2,6 +2,7 @@
 * Test on 32-bit systems
 * Correct unit test failures
 * Update man page
+* -Wformat-security errors (using string directly as fmt)
 * Update ChangeLog
 
 ## Python engine
