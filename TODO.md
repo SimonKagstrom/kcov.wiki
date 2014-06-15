@@ -27,6 +27,7 @@
 ## BASH engine
 * Make merge-repeated-runs work
 * Correct fn() { handling (nocode)
+* Correct values in index summary (off by ~1?)
 
 ## ELF parser
 * Rewrite to use libbfd
