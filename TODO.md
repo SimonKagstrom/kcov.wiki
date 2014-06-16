@@ -27,7 +27,6 @@
 ## BASH engine
 * Make merge-repeated-runs work
 * Correct fn() { handling (nocode)
-* Single else, then should be removed
 * Check that input is echoed to the terminal
 * Switch options separate on a line, e.g., a)
 * Correct values in index summary (off by ~1?)
