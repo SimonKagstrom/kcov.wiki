@@ -25,10 +25,7 @@
 * Use select() to avoid hanging on input from the kernel (allows output generation while waiting)
 
 ## BASH engine
-* Make merge-repeated-runs work
-* Correct fn() { handling (nocode)
-* Check that input is echoed to the terminal
-* Switch options separate on a line, e.g., a)
+* Update shcov bug reports that have been fixed with kcov
 
 ## ELF parser
 * Rewrite to use libbfd
