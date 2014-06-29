@@ -29,7 +29,6 @@
 * Correct fn() { handling (nocode)
 * Check that input is echoed to the terminal
 * Switch options separate on a line, e.g., a)
-* Correct values in index summary (off by ~1?)
 
 ## ELF parser
 * Rewrite to use libbfd
