@@ -6,6 +6,7 @@
 
 ## Python engine
 * Map last line of a multi-line string to the first on assignments
+* Ignore finally:
 * Handle backslashes
 * On exceptions, it seems the covered data is NULL:ed??
 * Use a C python module and skip the FIFO stuff altogether...
