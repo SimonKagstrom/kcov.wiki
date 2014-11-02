@@ -41,7 +41,7 @@
 
 ## Output
 * Add --merge option to just merge multiple output directories
-* Add robot framework test for --include-path, --include-pattern etc.
+* Add robot framework test for --include/exclude-path.
 * File locking to avoid races
 
 ### Web pages
