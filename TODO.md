@@ -6,7 +6,6 @@
 
 ## Python engine
 * Map last line of a multi-line string to the first on assignments
-* Ignore finally:
 * Handle backslashes
 * On exceptions, it seems the covered data is NULL:ed??
 * Use a C python module and skip the FIFO stuff altogether...
@@ -39,9 +38,6 @@
 * Produce database files of addresses-to-instrument so that binaries without symbols can be used
 * (Above) --create-database
 * Add a shared library that can be LD_PRELOAD:ed for coverage
-
-## C++11-izing, refactoring
-* panic_if -> static_assert
 
 ## Output
 * Add --merge option to just merge multiple output directories
