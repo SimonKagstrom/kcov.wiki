@@ -1,7 +1,8 @@
 ## Release critical (permanent list)
-* Test on PowerPC!
+* Fix PowerPC dlopen stuff (both build and run)
 * Test on 32-bit systems
 * Correct unit test failures
+* Change filename CRC into one based on path, not contents
 * Update man page
 * Update ChangeLog
 
