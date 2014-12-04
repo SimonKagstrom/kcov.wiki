@@ -2,7 +2,6 @@
 * Fix PowerPC dlopen stuff (both build and run)
 * Test on 32-bit systems
 * Correct unit test failures
-* Change filename CRC into one based on path, not contents
 * Update man page
 * Update ChangeLog
 
@@ -11,7 +10,6 @@
 * Handle backslashes
 * On exceptions, it seems the covered data is NULL:ed??
 * Use a C python module and skip the FIFO stuff altogether...
-* Accumulation of data is sometimes broken, unclear why
 
 ## Ptrace engine
 * solib: Keep current LD_PRELOAD (and add test for it)
@@ -27,13 +25,10 @@
 * See if something can be done about .init.text, .exit.text
 * Use select() to avoid hanging on input from the kernel (allows output generation while waiting)
 
-## BASH engine
-* Update shcov bug reports that have been fixed with kcov
-
 ## ELF parser
-* Rewrite to use libbfd
+* Rewrite to use libbfd (if possible...)
 * Show unreachable code somehow (e.g., to detect goto fail; goto fail; dead code-type of errors)
-* Add --verify option which disassembles symbols before setting breakpoints: Throw away entries in the middle of instructions
+* Issue #18: Add --verify option which disassembles symbols before setting breakpoints: Throw away entries in the middle of instructions
 
 ## Server mode
 * Separate output dir and database dir for --report-only
@@ -43,7 +38,7 @@
 * Add a shared library that can be LD_PRELOAD:ed for coverage
 
 ## Output
-* Add --merge option to just merge multiple output directories
+* Add --merge option to just merge multiple output directories (kcov-merge today)
 * Add robot framework test for --include/exclude-path.
 * File locking to avoid races
 
@@ -53,5 +48,5 @@
 
 ## Misc
 * Use uint64_t for addresses
-* Make ptrace build optional
+* Issue #21: Make ptrace build optional
 * Provide a hash-bang binary that does kcov collection (for python, shell etc)
