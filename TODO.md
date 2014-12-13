@@ -1,5 +1,4 @@
 ## Release critical (permanent list)
-* Fix PowerPC dlopen stuff (both build and run)
 * Test on 32-bit systems
 * Correct unit test failures
 * Update man page
@@ -8,7 +7,6 @@
 ## Python engine
 * Map last line of a multi-line string to the first on assignments
 * Handle backslashes
-* On exceptions, it seems the covered data is NULL:ed??
 * Use a C python module and skip the FIFO stuff altogether...
 
 ## Ptrace engine
