@@ -12,7 +12,6 @@
 ## Ptrace engine
 * solib: Keep current LD_PRELOAD (and add test for it)
 * Use kernel 3.1 PTRACE_SEIZE, PTRACE_INTERRUPT instead of attach?
-* Implement ARM-support
 * Make portable to FreeBSD, Mac OS X
 
 ## Kernel engine
