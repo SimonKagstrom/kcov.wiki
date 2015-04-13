@@ -24,7 +24,6 @@
 ## ELF parser
 * Rewrite to use libbfd (if possible...)
 * Show unreachable code somehow (e.g., to detect goto fail; goto fail; dead code-type of errors)
-* Issue #18: Add --verify option which disassembles symbols before setting breakpoints: Throw away entries in the middle of instructions
 
 ## Server mode
 * Separate output dir and database dir for --report-only
@@ -34,8 +33,6 @@
 * Add a shared library that can be LD_PRELOAD:ed for coverage
 
 ## Output
-* Add --merge option to just merge multiple output directories (kcov-merge today)
-* Add robot framework test for --include/exclude-path.
 * File locking to avoid races
 
 ### Web pages
